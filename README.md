@@ -21,7 +21,7 @@ Open http://localhost:3000 during development. Build output is `out/`; the postb
 
 The existing site pages are in Russian. An English primary handbook with a Russian duplicate remains a separate documentation task. Do not claim that the current site is fully bilingual.
 
-Cluster currently depends on Server ^4.2. Compatibility with the Server 7.x development branch is not established. Shared secrets must be provisioned outside Git; internal ports belong on a trusted network.
+The [current Cluster source manifest](https://github.com/localzet/Cluster/blob/382113271c7a6753698277936f97ff635385b3f3/composer.json) declares PHP `^8.2` and `localzet/server:^7.0`. These are declared Composer constraints, not evidence that every matching Server version has passed integration tests. Check the release-specific manifest and validated compatibility matrix before upgrading. Shared secrets must be provisioned outside Git; internal ports belong on a trusted network.
 
 ## Source layout
 
